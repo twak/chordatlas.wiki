@@ -17,7 +17,7 @@ several datasets are available [here](http://geometry.cs.ucl.ac.uk/projects/2017
 
 1. unzip the data
 1. start chordatlas
-1. select: `file`, `open...`, then select the tweed.xml in the root of the unzipped data
+1. select: `file`, `open...`, then select the tweed.xml in the root of the unzipped dataset
 1. select the layer `panos`, then click `download` to fetch the panoramas from google. watch the command line for progress. this will take up a bunch of disk space (5mb per image).
 1. (the mesh and gis data may cover different areas. you can select the `minimesh` layer and select `load all` to show all the mesh data; and "hide all" to hide it.)
 1. find a block surrounded by panorama with mesh data; use the select tool, and right click on it to create a block mesh layer.
