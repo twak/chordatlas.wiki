@@ -5,6 +5,8 @@ to get the bigsur optimisation and window detection to run:
 1. if you want to detect features (doors, windows...), install [nvidia-docker](https://github.com/NVIDIA/nvidia-docker). tested on an 8gb nvidia card.
 1. follow the bigsur data instructions below.
 
+here are rough-and-ready videos showing [mesh reconstruction](https://youtu.be/F1-ULudEy7I), and [working with panoramas](https://youtu.be/CP14x38zYVw).
+
 ## bigsur data
 
 several datasets are available [here](http://geometry.cs.ucl.ac.uk/projects/2017/bigsur/data/). we don't have a license to distribute the original data used in the paper, so the GIS data has been replaced by openstreetmap, and streetview photos have been updated.
