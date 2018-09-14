@@ -1,4 +1,4 @@
-## requirements
+## additional requirements
 
 info on [bigsur](http://www.twak.co.uk/2017/09/bigsur-large-scale-structured-urban.html).
 
