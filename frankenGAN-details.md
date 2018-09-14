@@ -1,0 +1,8 @@
+additional requirements and instructions to get started with frankenGAN. [video](https://youtu.be/Jz8q09r-RFg?t=1m32s).:
+
+1. install [nvidia-docker](https://github.com/NVIDIA/nvidia-docker). tested on an 8gb nvidia card.
+1. run the following to start [bikegan](https://github.com/twak/bikegan) in a temporary directory:
+`nvidia-docker run -v $(pwd)/input:/home/user/bikegan/input -v $(pwd)/output:/home/user/bikegan/output -it --rm twak/bikegan`
+1. in chordatlas' `file -> settings` menu, set the bikegan root to the temporary directory
+1. use the house tool to create a house (right click somewhere); use the select tool to select the new house.
+1. click `material`, then `joint`, then `redraw distribution` to texture the house with frankengan
