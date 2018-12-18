@@ -1,9 +1,10 @@
 info on [frankengan](https://www.twak.co.uk/2018/09/frankengan-guided-detail-synthesis-for.html).
 
-## additional requirements 
+## additional setup 
 
 1. install [nvidia-docker](https://github.com/NVIDIA/nvidia-docker). tested on an 8gb nvidia card.
-1. run the following to start [bikegan](https://github.com/twak/bikegan) in a temporary directory:
+1. ensure docker runs without sudo (as your local user). Follow these [instructions](https://docs.docker.com/install/linux/linux-postinstall/) to add yourself the docker group, then restart the computer.
+1. run the following to start [bikegan](https://github.com/twak/bikegan) in a temporary directory. :
 `nvidia-docker run -v $(pwd)/input:/home/user/bikegan/input -v $(pwd)/output:/home/user/bikegan/output -it --rm twak/bikegan`
 
 ## workflow
