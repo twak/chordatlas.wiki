@@ -1,4 +1,4 @@
-info on [frankengan](https://www.twak.co.uk/2018/09/frankengan-guided-detail-synthesis-for.html).
+info on [frankengan](https://www.twak.co.uk/2018/09/frankengan-guided-detail-synthesis-for.html) under ubuntu.
 
 ## additional setup 
 
