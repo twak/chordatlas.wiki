@@ -8,7 +8,7 @@ to build with mvn from the command line:
 - the output jar appears in the target directory
 - run with `java -jar -Xmx10g chordatlas-0.0.1-SNAPSHOT.jar`
 
-i develop with eclipse and maven. relevant configuration files are in the repositories.
+i develop with eclipse and maven on ubuntu. relevant configuration files are in the repositories.
 
 - main class is `org.twak.tweed.TweedFrame`
 - you have to ensure gurobi is visible set in eclipse's java environment variables
