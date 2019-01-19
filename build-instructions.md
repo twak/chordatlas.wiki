@@ -11,4 +11,4 @@ to build with mvn from the command line:
 i develop with eclipse and maven on ubuntu. relevant configuration files are in the repositories.
 
 - main class is `org.twak.tweed.TweedFrame`
-- you have to ensure gurobi is visible set in eclipse's java environment variables
+- gurobi's library must be set in eclipse's java environment variables
