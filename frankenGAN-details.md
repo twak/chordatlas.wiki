@@ -6,7 +6,7 @@ info on [frankengan](https://www.twak.co.uk/2018/09/frankengan-guided-detail-syn
 1. ensure docker runs without sudo (as your local user). Follow these [instructions](https://docs.docker.com/install/linux/linux-postinstall/) to add yourself the docker group, then restart ubuntu.
 1. run the following to start [bikegan](https://github.com/twak/bikegan) in a temporary directory. :
 ```
-mkdir input output \
+mkdir input output
 nvidia-docker run -v $(pwd)/input:/home/user/bikegan/input -v $(pwd)/output:/home/user/bikegan/output -it --rm twak/bikegan`
 ```
 
