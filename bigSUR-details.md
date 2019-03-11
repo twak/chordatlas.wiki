@@ -3,7 +3,7 @@
 info on [bigsur](http://www.twak.co.uk/2017/09/bigsur-large-scale-structured-urban.html).
 
 to get the bigsur optimisation and window detection to run:
-1. install and license [gurobi optimiser 7.52](http://www.gurobi.com/downloads/gurobi-optimizer). ensure gurobi is on your java library path before you start chordatlas.
+1. install and license [gurobi optimiser 7.52](http://www.gurobi.com/downloads/gurobi-optimizer). ensure gurobi is on your library path (`LD_LIBRARY_PATH=/path/to/gurobi/lib`) before you start chordatlas.
 1. if you want to detect features (doors, windows...), install [nvidia-docker](https://github.com/NVIDIA/nvidia-docker). tested on an 8gb nvidia card.
 1. follow the bigsur data instructions below.
 
