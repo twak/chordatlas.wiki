@@ -11,8 +11,8 @@ User interface hints:
 1. intermediate results (meshes, rendered images, and detected features) are written to the project's data diretory. some of these (in the `scratch` folder) are deleted when you quit.
 1. you can edit the visiblity of different layers with the layer-list check boxes
 
-Rough videos for various obscure use cases:
-1. [introduction to ui](https://youtu.be/Jz8q09r-RFg).
-1. [a pipeline to import obj files to the skeleton format](https://youtu.be/aJek-uGjyc0) so we can run FrankenGAN etc... over them.
-1. [projecting a panorama onto a mesh](https://youtu.be/pHMRRZ6hbmo). This shows the google panorama + obj mesh pipeline for reprojecting panoramas onto buildings.
+Rough videos showing various convoluted UI paths for obscure use cases:
+1. [introduction to the ui](https://youtu.be/Jz8q09r-RFg).
+1. [a pipeline to import obj files to the skeleton format](https://youtu.be/aJek-uGjyc0) so we can run FrankenGAN etc...
+1. [projecting a panorama onto a mesh](https://youtu.be/pHMRRZ6hbmo). This shows the panorama and obj mesh pipeline for reprojecting panoramic images onto building meshes.
 1. [loading panormas into chordatals](https://youtu.be/CP14x38zYVw) and rendering orthographics on facades. 
