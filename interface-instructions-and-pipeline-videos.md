@@ -15,4 +15,4 @@ Rough videos for various obscure use cases:
 1. [introduction to ui](https://youtu.be/Jz8q09r-RFg).
 1. [a pipeline to import obj files to the skeleton format](https://youtu.be/aJek-uGjyc0) so we can run FrankenGAN etc... over them.
 1. [projecting a panorama onto a mesh](https://youtu.be/pHMRRZ6hbmo). This shows the google panorama + obj mesh pipeline for reprojecting panoramas onto buildings.
-1. [loading panormas into chordatals](https://youtu.be/CP14x38zYVw). 
+1. [loading panormas into chordatals](https://youtu.be/CP14x38zYVw) and rendering orthographics on facades. 
