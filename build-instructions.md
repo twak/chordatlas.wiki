@@ -11,4 +11,7 @@ to build with mvn from the command line:
 i develop with eclipse and maven on ubuntu. relevant configuration files are in the repositories.
 
 - main class is `org.twak.tweed.TweedFrame`
-- gurobi library must be on java's library path
+- gurobi library must be on java's library path to run the optimisation code
+- the java ServiceLoader system is used to add plugins to the tweed core - additional projects (such as tweedstreets) should be added in chordatlas' Run (or Debug) configurations in the classpath tab.
+
+here is a video showing the later part of setting up the build in [setting up the build in intellij](https://youtu.be/SRc9lHcx2HY).
