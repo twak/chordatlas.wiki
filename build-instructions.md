@@ -1,6 +1,6 @@
 to build with mvn from the command line:
 
-- [java development kit 1.11+](http://openjdk.java.net/install/)
+- [java development kit 8+](http://openjdk.java.net/install/)
 - [maven](https://maven.apache.org/)
 - run `mvn install` for [jutils](https://github.com/twak/jutils), [campskeleton](https://github.com/twak/campskeleton), and [siteplan](https://github.com/twak/siteplan)
 - run `mvn package` for [chordatlas](https://github.com/twak/chordatlas)
