@@ -15,3 +15,5 @@ nvidia-docker run -v $(pwd)/input:/home/user/bikegan/input -v $(pwd)/output:/hom
 1. in chordatlas' `file -> settings` menu, set the `bikegan root` to the temporary directory
 1. use the house tool to create a house (right click somewhere); use the select tool to select the new house.
 1. click `material`, then `joint`, then `redraw distribution` to texture the house with frankengan
+
+[undergrad project on FrankenGAN](https://dspace.mit.edu/bitstream/handle/1721.1/123167/1129384696-MIT.pdf?sequence=1&isAllowed=y) by [leekkww](https://github.com/leekkww)
