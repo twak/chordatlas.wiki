@@ -23,8 +23,10 @@ here is a video showing the later part of setting up the build in [setting up th
 
 ### docker
 
-Another to build the binary (jar) is to use the docker container, this will dump the output jar into the current director
+to build the binary (jar) with docker run these commands. The second will dump the output jar into the current directory
 
 ```docker image build --tag chordatlas --file Dockerfile build```
 
 ```docker run -v ${PWD}:/output chordatlas update_and_export.sh```
+
+```java -jar chordatlas-0.0.1.jar```
