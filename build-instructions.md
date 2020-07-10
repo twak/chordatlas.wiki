@@ -12,7 +12,7 @@ to build with mvn from the terminal:
 if you are building mvn profile `dev` rather than `release` you will also need to:
 - run `mvn install` for [jutils](https://github.com/twak/jutils), [campskeleton](https://github.com/twak/campskeleton), and [siteplan](https://github.com/twak/siteplan)
 
-i develop with eclipse and maven on ubuntu. relevant configuration files are in the repositories.
+i develop with intellj and ubuntu. some relevant configuration files are in the repositories.
 
 - main class is `org.twak.tweed.TweedFrame`
 - the java ServiceLoader system is used to add plugins to the tweed core - additional projects (such as [tweedstreets](https://github.com/twak/tweedstreets/) should be added in chordatlas' Run (or Debug) configurations in the classpath tab.
