@@ -29,4 +29,6 @@ to build the binary (jar) with docker run these commands. The second will dump t
 
 ```docker run -v ${PWD}:/output chordatlas update_and_export.sh```
 
-```java -jar chordatlas-0.0.1.jar```
+and run with (requires local, licensed, gurobi):
+
+```java -jar -Xmx10g chordatlas-0.0.1.jar```
