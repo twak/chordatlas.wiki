@@ -27,4 +27,4 @@ Another to build the binary (jar) is to use the docker container, this will dump
 
 ```docker image build --tag chordatlas --file Dockerfile build```
 
-```docker run -v ${PWD}:/output twak/chordatlas update_and_export.sh```
+```docker run -v ${PWD}:/output chordatlas update_and_export.sh```
