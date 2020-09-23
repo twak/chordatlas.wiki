@@ -9,3 +9,4 @@ the adventurous hacker might try to compile their own:
     * if you save the results as "panos/todo.list" in a project directory and create a panorama layer in the same place, then an option to download the panorama images will appear in the block layer options in chordatlas.
 1. [Segnet-Facade](https://github.com/jfemiani/facade-segmentation) is our CNN for finding features in street view images.
 1. [here's some hacky code](https://github.com/twak/chordatlas/blob/master/src/org/twak/readTrace/ReadTrace.java) that might help you download meshes from online 3D services.
+1. [a video](https://www.youtube.com/watch?v=OP8PbY9XtFU) showing how to align a mesh to the GIS footprints.
