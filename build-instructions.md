@@ -32,3 +32,7 @@ to build the binary (jar) with docker run these commands. The second will dump t
 and run with (requires local, licensed, gurobi for bigSUR optimisation):
 
 ```java -jar -Xmx10g chordatlas-0.0.1.jar```
+
+### known issues
+
+- if the 3D window is "shrunk", you can add the vm argument ``-Dsun.java2d.uiScale=1``
